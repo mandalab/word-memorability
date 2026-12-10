@@ -1,0 +1,7 @@
+code_files/src/figures.ipynb
+code_files/final_run_check/
+code_files/figures/
+code_files/raw_data/consent.csv
+code_files/src/figures_out/
+code_files/*.pdf
+.DS_Store
